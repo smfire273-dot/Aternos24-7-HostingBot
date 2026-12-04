@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "NotFireEdit.aternos.me",
+    "port": 54372,
     "version": "",
     "try-creative": false
   },
